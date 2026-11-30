@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "test_mode": true,
+  "ads_enabled": true,
+  "banner_enabled": true,
+  "native_enabled": true,
+  "interstitial_enabled": true,
+  "rewarded_enabled": false,
+  "app_open_enabled": true,
+
+  "banner_position": "top",
+  "banner_size": "320x50",
+  "native_interval": 6,
+  "interstitial_click_interval": 25,
+  "interstitial_cooldown_seconds": 180,
+  "app_open_cooldown_seconds": 300,
+  "app_open_min_background_seconds": 60,
+  "app_open_enabled_after_sessions": 3,
+
+  "ad_units": {
+    "android": {
+      "banner": "ca-app-pub-3940256099942544/6300978111",
+      "native": "ca-app-pub-3940256099942544/2247696110",
+      "interstitial": "ca-app-pub-3940256099942544/1033173712",
+      "rewarded": "ca-app-pub-3940256099942544/5224354917",
+      "app_open": "ca-app-pub-3940256099942544/9257395921"
+    }
+  }
+}
