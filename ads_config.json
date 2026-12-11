@@ -1,12 +1,12 @@
 {
   "version": 1,
   "test_mode": false,
-  "ads_enabled": false,
-  "banner_enabled": false,
-  "native_enabled": false,
-  "interstitial_enabled": false,
-  "rewarded_enabled": false,
-  "app_open_enabled": false,
+  "ads_enabled": true,
+  "banner_enabled": true,
+  "native_enabled": true,
+  "interstitial_enabled": true,
+  "rewarded_enabled": true,
+  "app_open_enabled": true,
 
   "banner_position": "top",
   "banner_size": "320x50",
@@ -19,11 +19,11 @@
 
   "ad_units": {
     "android": {
-      "banner": "ca-app-pub-3940256099942544/6300978111",
-      "native": "ca-app-pub-3940256099942544/2247696110",
-      "interstitial": "ca-app-pub-3940256099942544/1033173712",
-      "rewarded": "ca-app-pub-3940256099942544/5224354917",
-      "app_open": "ca-app-pub-3940256099942544/9257395921"
+      "banner": "ca-app-pub-3380498514301154/3677603001",
+      "native": "ca-app-pub-3380498514301154/4631592028",
+      "interstitial": "ca-app-pub-3380498514301154/4615280151",
+      "rewarded": "ca-app-pub-3380498514301154/7468287165",
+      "app_open": "ca-app-pub-3380498514301154/7716920368"
     }
   }
 }
